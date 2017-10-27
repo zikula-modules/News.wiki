@@ -1,1 +1,1 @@
-[MU(t) Beratung Internet - Webdesign with zikula](http://webdesign-in-bremen.com)
+[Homepages mit Zikula](https://homepages-mit-zikula.de)
